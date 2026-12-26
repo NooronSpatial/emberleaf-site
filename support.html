@@ -3,47 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emberleaf — Support</title>
-<meta name="description" content="Help with Emberleaf: the plan, Apple Health, the coach and the models, the Apple Watch app.">
+<title>Daywell — Support</title>
+<meta name="description" content="Help with Daywell: voice coach, proactive cards, daily history, Apple Health, on-device models, and Apple Watch.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header class="brand"><span class="mark" aria-hidden="true"></span><a href="./">Emberleaf</a></header>
+<main class="narrow">
+  <header class="topbar">
+    <a class="brand" href="./">
+      <img src="assets/icon.png" alt="Daywell app icon">
+      <span>Daywell</span>
+    </a>
+    <nav class="top-links">
+      <a href="./">Overview</a>
+      <a class="active" href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
 
+  <p class="eyebrow">Daywell Help</p>
   <h1>Support</h1>
-  <p class="lead">Answers to the questions we expect, and how to reach us for the rest.</p>
+  <p class="lead">Answers to common questions, and how to reach us for anything else.</p>
 
   <div class="card">
-    <h2>Reach us</h2>
-    <p>Open an issue at <a href="https://github.com/NooronSpatial/emberleaf-site/issues">github.com/NooronSpatial/emberleaf-site/issues</a> — it is public, so leave out anything personal.<br>
-    Please say which iPhone and iOS version you use, and what you tapped just before the problem.</p>
-    <p>Emberleaf has no account, so nobody can look into your data — there is none on our side. Screenshots help.</p>
+    <h3>Reach us</h3>
+    <p>Open an issue at <a href="https://github.com/NooronSpatial/emberleaf-site/issues">github.com/NooronSpatial/emberleaf-site/issues</a> — it is public, so please leave out personal health details. Let us know your iPhone model, iOS version, and what happened. Daywell has no accounts or servers, so screenshots help.</p>
   </div>
 
-  <h2>The plan</h2>
-  <p><strong>Why are my portions different from the recipe on the page?</strong> Every dish is scaled to your own daily target: the first meal is 45 % of it, the second 55 %. Change your weight, activity or loss rate in Settings and the portions follow.</p>
-  <p><strong>My target says a slower rate than the one I picked.</strong> Emberleaf never plans below 1,200 kcal a day for a woman or 1,500 for a man. When the rate you chose would go below that floor, the app keeps the floor and tells you the real weekly rate it delivers.</p>
-  <p><strong>I want to start over, or I started on the wrong day.</strong> Settings › Program Day lets you move the start to an earlier day or restart the twelve weeks from today. The plans are regenerated and the reminders rebuilt.</p>
-  <p><strong>Can I change a meal?</strong> Open the meal and tap Swap for another of that week's fourteen dishes, or log your own food into that slot.</p>
+  <h2>Using the Pocket Coach</h2>
+  <p><strong>How do I open Settings, past days, or the Recipe Library?</strong> Tap the <strong>☰</strong> menu button in the top-left corner or swipe in from the left edge of the screen. Your side drawer holds Today’s Coach, Body &amp; Trends, Recipe Library (182 dishes), Workouts &amp; Move, Shopping List, searchable every-day history, theme switcher (Obsidian / Editorial), Coach Setup, and Settings.</p>
+  <p><strong>How do I log food or tweak portions?</strong> Tap the microphone and tell Daywell what you ate, type in the bottom bar, or tap the calories pill in the top ribbon. Every logged meal appears with a live <strong>0.5×–1.5×</strong> portion slider and one-tap <strong>Undo</strong>.</p>
+  <p><strong>How does Daywell know my “usual” meal or next move?</strong> Daywell privately inspects your last 14 days of logs, time of day, remaining protein/calories, steps, and Apple Health recovery right on your iPhone — never in the cloud.</p>
+  <p><strong>Why won’t my calorie target go lower?</strong> Daywell keeps sustainable safety floors (never below 1,200 kcal/day for women or 1,500 kcal/day for men) and shows the realistic weekly pace your body target delivers.</p>
 
-  <h2>Apple Health</h2>
-  <p><strong>Steps or weight show nothing.</strong> Emberleaf reads them from Apple Health only with permission. Open the Health app › your picture › Apps › Emberleaf and turn on the categories you want to share. The dashboard updates the next time it opens.</p>
-  <p><strong>I deleted a weigh-in — is it gone from Health too?</strong> Yes. The sample Emberleaf wrote is deleted with it. Weigh-ins that came from another app or the Health app itself are not touched.</p>
+  <h2>On-Device Voice &amp; AI Models</h2>
+  <p><strong>The microphone says a model needs to be downloaded.</strong> Daywell runs AI privately on your iPhone. On devices with Apple Intelligence enabled, no download is required. On other supported iPhones, open the side drawer and tap <strong>Daywell AI › Coach Setup</strong> (or <strong>Settings › Coach Setup</strong>) to download the on-device language model, speech recognizer, or Kokoro voice over Wi-Fi.</p>
+  <p><strong>Is anything sent to a server?</strong> No. Speech recognition, reasoning, and voice synthesis all run on your device. The only network traffic is downloading optional model weights from Hugging Face. See the <a href="privacy.html">privacy policy</a>.</p>
 
-  <h2>The coach and the models</h2>
-  <p><strong>The Talk button says something is missing.</strong> The coach runs on your phone. On an iPhone with Apple Intelligence it needs nothing extra. On other iPhones it needs a language model: Settings › Models › Download (about 2 GB, over Wi-Fi is best). The ear (speech to text) and the voice can be downloaded there too, or you can use Apple's.</p>
-  <p><strong>Is anything sent to a server?</strong> No. Speech, thinking and speaking all happen on the device. The only network traffic is the model download itself. See the <a href="privacy.html">privacy policy</a>.</p>
-  <p><strong>The coach gave a number I cannot find in the app.</strong> It should not. The coach is instructed to use only the numbers on your plan and to say when it does not know. If it invents one, please send us the sentence — that is a bug we want.</p>
-
-  <h2>Apple Watch</h2>
-  <p><strong>The watch shows an old day.</strong> Open Emberleaf on the iPhone once; the phone sends the current day to the watch when it reconnects. The watch never invents a day on its own, so it would rather show yesterday than a guess.</p>
+  <h2>Apple Health &amp; Apple Watch</h2>
+  <p><strong>Steps, sleep, or recovery aren’t showing.</strong> Open the iOS <strong>Health</strong> app › your profile picture › <strong>Apps › Daywell</strong> and allow reading Steps, Sleep, Heart Rate, HRV, Resting Heart Rate, Weight, and Workouts.</p>
+  <p><strong>If I delete a weigh-in in Daywell, is it removed from Apple Health?</strong> Yes — any weight sample written by Daywell is deleted together with the entry. Weigh-ins from other apps are untouched.</p>
+  <p><strong>My Apple Watch shows an earlier day.</strong> Open Daywell once on your iPhone; it pushes your current day to the watch as soon as the two devices reconnect.</p>
 
   <h2>Deleting your data</h2>
-  <p>Delete the app: everything Emberleaf stored goes with it. To remove what it wrote to Apple Health, use the Health app › Sharing › Apps › Emberleaf › Delete All Data from Emberleaf.</p>
+  <p>Deleting the Daywell app removes all locally stored meals, workouts, check-ins, and settings. To remove samples written to Apple Health, open <strong>Health › Sharing › Apps › Daywell › Delete All Data from Daywell</strong>.</p>
 
   <footer>
-    <nav class="pages"><a href="./">Emberleaf</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+    <nav class="pages">
+      <a href="./">Daywell</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
   </footer>
 </main>
 </body>

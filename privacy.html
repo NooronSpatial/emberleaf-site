@@ -3,66 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emberleaf — Privacy Policy</title>
-<meta name="description" content="Emberleaf collects no data. Everything stays on your iPhone and Apple Watch.">
+<title>Daywell — Privacy Policy</title>
+<meta name="description" content="Daywell collects no data. Everything — including voice AI, daily logs, and Apple Health recovery — stays on your iPhone and Apple Watch.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header class="brand"><span class="mark" aria-hidden="true"></span><a href="./">Emberleaf</a></header>
+<main class="narrow">
+  <header class="topbar">
+    <a class="brand" href="./">
+      <img src="assets/icon.png" alt="Daywell app icon">
+      <span>Daywell</span>
+    </a>
+    <nav class="top-links">
+      <a href="./">Overview</a>
+      <a href="support.html">Support</a>
+      <a class="active" href="privacy.html">Privacy</a>
+    </nav>
+  </header>
 
+  <p class="eyebrow">Privacy Promise</p>
   <h1>Privacy Policy</h1>
-  <p class="lead">Effective 19 September 2026. Short version: Emberleaf collects nothing. Your data stays on your devices.</p>
+  <p class="lead">Updated 26 December 2026. Short version: Daywell collects nothing. Everything stays on your devices.</p>
 
   <div class="card">
-    <h2>What Emberleaf collects</h2>
-    <p><strong>Nothing.</strong> Emberleaf has no account, no sign-in, no analytics, no advertising, no crash-reporting service and no server of its own. The app never sends your personal data anywhere. The App Store label for Emberleaf is “Data Not Collected”, and this page explains why that is true.</p>
+    <h3>What Daywell collects</h3>
+    <p><strong>Nothing.</strong> Daywell (formerly Emberleaf) has no account, no sign-in, no analytics, no advertising, no crash-reporting SDK, no location sharing, and no backend server. The App Store privacy label is “Data Not Collected”.</p>
   </div>
 
   <h2>What stays on your iPhone</h2>
-  <p>Everything you enter or the app works out lives in the app's own database on your iPhone:</p>
+  <p>Everything you log or Daywell learns lives strictly in the app’s local database on your iPhone:</p>
   <ul>
-    <li>your profile — age, sex, height, weight, activity level, goal and the loss rate you chose;</li>
-    <li>your 12-week plan, the meals you swapped, the food you logged and the extras you added;</li>
-    <li>your weigh-ins, workouts, sets, weights and reps;</li>
-    <li>your shopping lists and what you ticked off;</li>
-    <li>your settings, including which voice and which model you picked.</li>
+    <li>your profile — age, sex, height, weight, activity level, goal, and preferred cuisines;</li>
+    <li>your daily food logs, portion tweaks, mood and hydration check-ins, and 14-day local habit patterns;</li>
+    <li>your weigh-ins, workouts, adaptations, sets, weights, and reps;</li>
+    <li>your shopping lists and app preferences (such as Obsidian or Editorial theme and voice settings).</li>
   </ul>
-  <p>Like any app's data, it is included in your own device backup (iCloud Backup or a computer backup) under your Apple account. Emberleaf does not sync it to any cloud of its own. Deleting the app deletes the data.</p>
+  <p>As with any iOS app, local data may be included in your own Apple device backup (iCloud Backup or local computer backup) under your Apple Account. Daywell operates no cloud sync of its own. Deleting the app deletes all local data.</p>
 
   <h2>Apple Health</h2>
-  <p>If you allow it, Emberleaf <strong>reads</strong> steps, weight, active energy, heart rate, heart rate variability, resting heart rate, sleep and workouts from Apple Health, to show your progress and estimate your recovery, and <strong>writes</strong> the weigh-ins you log and the workouts you finish. You can change or withdraw this permission at any time in the Health app under Sharing.</p>
-  <p>Health data is read on the device and stays there. Emberleaf never transmits Health data, never uses it for advertising or marketing, never sells it and never shares it with anyone. When you delete a weigh-in in Emberleaf, the app also deletes the sample it wrote to Health.</p>
+  <p>With your permission, Daywell <strong>reads</strong> steps, weight, active energy, heart rate, heart rate variability (HRV), resting heart rate, sleep, and workouts from Apple Health to calculate recovery and guide your day, and <strong>writes</strong> weigh-ins and completed workouts you record in Daywell.</p>
+  <p>All HealthKit processing happens strictly on-device. Daywell never transmits Health data, never uses it for marketing or advertising, never sells it, and never shares it with third parties. You can revoke permissions anytime in the Apple Health app.</p>
 
-  <h2>Microphone and speech</h2>
-  <p>The microphone is used only while you hold the microphone button to say what you ate, or while you are in a conversation with the coach. Speech is turned into text <strong>on the device</strong> — by Apple's speech framework or by a Whisper model you downloaded. No recording is kept and no audio leaves the phone.</p>
+  <h2>Microphone, speech &amp; on-device AI</h2>
+  <p>The microphone is used only while you actively talk to Daywell. Speech-to-text, coaching responses, meal macro estimates, and spoken voice replies run <strong>100% on your iPhone</strong> via Apple Intelligence / Apple Speech or local models (Qwen3 4B, Whisper, Kokoro) that you explicitly choose to download. No audio recordings are stored and no conversation text leaves your device.</p>
 
-  <h2>The coach and the estimates</h2>
-  <p>The coach, and the estimate of what you ate, run on the device: with Apple Intelligence's on-device model where your iPhone has it, or with a language model you download once. Your conversation is not sent to any server, not stored beyond the current conversation, and not used to train anything.</p>
+  <h2>Optional model downloads — the only network traffic</h2>
+  <p>Only when you tap <em>Download</em> in Coach Setup does Daywell fetch open model weights from <code>huggingface.co</code> over HTTPS. No account identifier or personal data is sent with those requests. If you use Apple Intelligence and Apple’s built-in speech/voice, Daywell makes no network requests at all.</p>
 
-  <h2>Model downloads — the only network traffic</h2>
-  <p>When you tap <em>Download</em> in Settings › Models, Emberleaf fetches model files (the speech model, the language model, the voice) from <code>huggingface.co</code> over HTTPS. As with any download, that server sees your IP address while it serves the file. Emberleaf sends nothing else with the request — no identifier, no data about you. If you never download a model, the app makes no network request at all.</p>
-
-  <h2>Apple Watch and widgets</h2>
-  <p>The Apple Watch app receives your day's plan and workouts from the iPhone over Apple's device-to-device connection and keeps a copy on the watch. Widgets read a small snapshot the app writes in a container shared only between Emberleaf and its own widgets. Nothing in this path leaves your devices.</p>
-
-  <h2>Notifications</h2>
-  <p>Meal and workout reminders are local notifications, scheduled on your iPhone. Emberleaf has no push server.</p>
+  <h2>Apple Watch, widgets &amp; notifications</h2>
+  <p>The Apple Watch companion receives your current day directly over Apple’s device-to-device WatchConnectivity link. Widgets read a local shared App Group container on your iPhone. Reminders are local iOS notifications; Daywell has no push server.</p>
 
   <h2>Children</h2>
-  <p>Emberleaf is a weight-management and fitness app for adults. It is not directed at children, and we knowingly collect no data from anyone — children included.</p>
+  <p>Daywell is a wellness and fitness app designed for adults. We knowingly collect no data from anyone, including children.</p>
 
-  <h2>Your rights</h2>
-  <p>Because we hold no data about you, there is nothing for us to access, correct, export or erase on your behalf: all of it is on your device, under your control. To erase everything, delete the app; to remove what the app wrote to Apple Health, use the Health app (Sharing › Apps › Emberleaf › Delete All Data from Emberleaf).</p>
-
-  <h2>Changes</h2>
-  <p>If Emberleaf ever starts to collect anything, this page will say so before that version ships, and the App Store label will change with it.</p>
-
-  <h2>Contact</h2>
-  <p>Questions about privacy: <a href="support.html">the support page</a>.</p>
+  <h2>Your rights &amp; contact</h2>
+  <p>Because we hold no data about you on any server, all data remains exclusively under your control on your device. Questions? Visit our <a href="support.html">Support page</a>.</p>
 
   <footer>
-    <nav class="pages"><a href="./">Emberleaf</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+    <nav class="pages">
+      <a href="./">Daywell</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
   </footer>
 </main>
 </body>
